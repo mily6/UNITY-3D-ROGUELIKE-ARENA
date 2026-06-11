@@ -1,0 +1,42 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / Rider generated files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Unity generated metadata/cache
+*.pidb.meta
+*.pdb
+*.mdb
+sysinfo.txt
+
+# Crash reports
+[Cc]rash[Rr]eports/
+
+# Asset store tools
+[Aa]ssets/AssetStoreTools*
+
+# Builds and packages
+*.apk
+*.aab
+*.unitypackage
+
+# Security & OS
+.env
+.env.*
+.DS_Store
